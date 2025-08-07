@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>兌換代碼頁面</title>
+    <style>
+        body {
+            font-family: "Microsoft JhengHei", sans-serif;
+            text-align: center;
+            background-color: #f0f0f0;
+            padding-top: 100px;
+        }
+        input, button {
+            font-size: 18px;
+            padding: 10px;
+            margin: 10px;
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 22px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1>請輸入密碼領取兌換代碼</h1>
+    <input type="text" id="password" placeholder="輸入密碼">
+    <button onclick="checkPassword()">兌換</button>
+    <div id="result"></div>
+
+    <script>
+        function checkPassword() {
+            var password = document.getElementById("password").value;
+            var result = document.getElementById("result");
+
+            if (password === "likehhhzv522game") {
+                result.style.color = "green";
+                result.innerText = "你的代碼是：FIY2025";
+            } else {
+                result.style.color = "red";
+                result.innerText = "密碼錯誤，請再試一次";
+            }
+        }
+    </script>
+</body>
+</html>
